@@ -1,15 +1,13 @@
 grid = [x.strip() for x in open("input.txt").readlines()]
-
 trees = []
-
 for row, i in enumerate(grid):
     for column, j in enumerate(i):
         if j == '#':
             trees.append((int(row),int(column)))
 
-total = 0
-
 # Part 1
+
+total = 0
 
 for idx, location in enumerate(trees):
     for tree in trees[idx+1::]:
